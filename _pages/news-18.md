@@ -27,6 +27,6 @@ The citywide averages mask differences across Shenzhen. With more potential driv
 
 > _Daily travel, energy use and well-to-wheel CO₂ emissions per person by mode under expanded driver supply, compared with the 2035 baseline_
 
-<img src="/images/news-17-3.png" alt="District differences in accessibility, housing price growth and population under expanded driver supply, compared with the 2035 baseline" width="600"/>
+<img src="/images/news-18-3.png" alt="District differences in accessibility, housing price growth and population under expanded driver supply, compared with the 2035 baseline" width="600"/>
 
 > _District differences in accessibility, housing price growth and population under expanded driver supply, compared with the 2035 baseline_
