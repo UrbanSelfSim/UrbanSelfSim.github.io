@@ -6,6 +6,12 @@ author_profile: true
 redirect_from:
   - /resume
 ---
+**<font color=Blue>[Paper]</font> [A Ride-Hailing Paper Published in Transportation Research Part D: Transport and Environment](news-18.md)**
+
+*Posted on 29 December 2026*
+
+Our research group is pleased to announce that the paper “Uncovering How Ride-Hailing Reshapes Mobility, Accessibility, Energy Use, and Emissions in Shenzhen” has been published online in Transportation Research Part D... [Read more](news-20260714-conference.md)
+
 **<font color=Blue>[Conference]</font> [Conference Presentation at City+2026@Mytilene](news-20260714-conference.md)**
 
 *Posted on 14 July 2026*
